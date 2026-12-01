@@ -4,8 +4,29 @@
         <title>
             My Web Page
         </title>
+        <style>
+            #main-heading{
+                color: brown;
+                font-size: 32px;
+            }
+            ul{
+                background-color: #721034; 
+                color:white;
+                padding: 14px 28px;
+                border-radius: 14px;
+            }
+            .subject-highlight{
+                color: darkred;
+                font-weight: bold;
+            }
+            #my-name{
+                color: blueviolet;
+                font-weight: bold;
+            }
+        </style>
+        </head>
         <body>
-            <h1>Pages</h1>
+            <h1 id="main-heading">Pages</h1>
             <br><br>
             <p>Lorem ipsum <br>dolor sit amet consectetur,<br> adipisicing elit. <mark>Haider ali</mark>Maxime rerum at sapiente,<i>My Name is Mohd Yameen</i> nisi, neque repellendus dicta impedit, iste <b>Rampur</b> unde perferendis ipsum omnis inventore provident enim ipsam nulla <del> $500 </del>optio sunt dolor!
             </p>
@@ -16,7 +37,7 @@
             </ul>
             <ol type="a"> 
                 <li>Hindi</li>
-                <li>English </li>
+                <li class="subject-highlight">English </li>
                 <li>Math </li>
                 <li>Physics</li>
             </ol>
@@ -55,7 +76,7 @@
                 </section>
              </main>
              <form action="/submit" method="past" complete="on">
-                <label>Name:</label>
+                <label id="my-name">Name:</label>
                 <input type="text"><br><br>
                 <label>Mobile Number:</label>
                 <input type="Number"><br><br>

@@ -1,0 +1,21 @@
+h1{
+    color: rgb(65, 82, 214);
+}
+#paragraph{
+    color: rgb(230, 93, 14);
+}
+img{
+    height: 200px; width: 200px;
+    
+}
+#my-image{ border: 2px dashed red;
+
+}
+ #first-item{ 
+    color: crimson;
+    font-weight: bold;
+}
+#music{
+    color:brown;
+    font-weight:bold ;
+}

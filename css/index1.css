@@ -1,0 +1,119 @@
+h1{
+    color:rgb(40, 100, 67);
+}
+img{
+width: 200px; height: 200px;
+}
+#my-image{border:2px dashed red;
+}
+.myimage{
+    border-radius: 25%;
+}
+#section>div>img{
+    border: 3px solid rgb(77, 255, 0);
+}
+.container>h1{ color: darkkhaki; 
+    font-weight: 9000;
+    font-size: 40px;
+}
+.border-div{
+    height:200px ; width: 200px;
+    background-color: aqua;
+    border-style: solid;
+    border-top: 2px solid red;
+    border-right: 2px solid rgb(238, 34, 245);
+    border-bottom: solid rgb(71, 56, 234);
+    border-left: solid rgb(218, 241, 45);
+    border-radius: 50%;
+}
+.para-one{
+/* text-transform: capitalize; */
+/* text-transform:uppercase; */
+/* text-transform:lowercase; */
+/* text-transform:none; */
+text-indent: 200px;
+word-spacing: 10px;
+line-height: 50px;
+letter-spacing: 2px;
+white-space: none;
+}
+.para-span{
+    text-decoration: overline;}
+    .para-span2{
+    background-color: white;
+    border: 10px solid transparent;
+}
+#rupee{
+    text-decoration: line-through;
+}
+#text-prop-div{
+    background-color: blanchedalmond;
+    height: 400px; width: 300px; padding: 30px;
+    margin-top: 20px;
+    /* text-align: center; */
+    /* text-align: left; */
+    /* text-align: right; */
+    /* text-justify: right; */
+    direction: ltr;
+    overflow: hidden;
+    border: 10px solid transparent;
+    border-image-source: url("../images/photo3.jpg");
+    border-image-width: 10px;
+    border-image-slice: 30;
+    color: brown;
+}
+.section-five{
+    background-color: aquamarine;
+    /* width: 100%; */
+    padding: 30px;
+}
+.box{
+    border:1px solid red; height: 100px;
+    width: 150px;
+    margin: 5px;
+}
+#box-1{
+    /* text-shadow: -1px -5px 1px pink; */
+    /* font-weight: bold; */
+    font-weight: bolder;
+    /* font-weight: normal; */
+    font-weight: 900;
+    /* font-size: 11px; */
+    /* font-size: 1rem; */
+    font-size: 1em;
+    font-size: 100%; font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-style: italic;
+    font-style:oblique;
+    font-style: normal;
+    font-variant: small-caps;
+    font-variant: normal;
+}
+/* Line 91 se start karein */
+#box-1 {
+    background-color: lightcoral;
+    font-size: 8px;
+    line-height: 1.25;
+    padding: 5px;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+#box-2 {
+    background-color: gold;
+    font-size: 11px;
+    line-height:1.25 ;
+    padding: 5px;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+#box-3 {
+    background-color: lightblue;
+}
+#box-4 {
+    background-color: lightgreen;
+}
+#box-5 {
+    background-color: plum;
+}
+#box-6 {
+    background-color: peachpuff;
+}

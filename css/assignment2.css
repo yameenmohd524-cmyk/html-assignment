@@ -1,0 +1,43 @@
+body {
+  background-color: lightblue;
+  margin: 20px;
+}
+
+.hero-header {
+  background-image: url("../images/photo1.jpg");
+  background-size: cover;
+  background-position: center;
+  padding: 15px;
+}
+
+h1 {
+  color: royalblue;
+  text-align: center;
+  font-family: Arial, Verdana, sans-serif;
+  font-size: 36px;
+  font-weight: bold;
+  margin-top: 40px;
+}
+
+p {
+  color: purple;
+  text-align: justify;
+  line-height: 1.5;
+  font-size: 16px;
+  margin-bottom: 30px;
+}
+
+ul
+li {
+  color: darkslateblue;
+}
+
+li {
+  font-style: italic;
+  padding: 5px;
+}
+
+button {
+  text-transform: uppercase;
+  padding: 10px;
+}

@@ -1,0 +1,80 @@
+.container{
+    background-color: bisque;
+    display:grid;
+    /* display: flex; */
+    /* grid-template-columns: auto auto auto auto auto; */
+    /* grid-template-columns: 50% auto auto auto; */
+    grid-template-columns: repeat(5,auto);
+    grid-template-rows: repeat(5,150px);
+    /* display: flex; */
+    /* align-items: center; */
+    /* column-gap: 15px; */
+    /* row-gap: 15px; */
+    padding: 2px;
+    margin: 2px;
+}
+.box{
+    height: 150px;
+    width: 150px;
+    border: 10px solid rgb(14, 1, 1);
+    padding: 5px;
+    margin: 2px;
+    
+}
+#box1{
+    background-color: brown;
+    /* width: 300px; */
+    /* grid-column-start: 1; */
+    /* grid-column-end: 4; */
+    /* grid-row-start: 4; */
+    /* grid-row-end: 6; */
+    /* grid-column: 1/5; */
+    /* height: 50px; */
+}
+#box2{
+    background-color: blue;
+    /* grid-column-start: 1; */
+    /* grid-column-end: 3; */
+    /* grid-row-start: 2; */
+    /* grid-row-end: 4; */
+    /* grid-row: span 1; */
+}
+#box3{
+    background-color: aliceblue;
+    /* grid-row-start: 1; */
+    /* grid-row-end: 4; */
+}
+#box4{
+    background-color: aqua;
+}
+#box5{
+    background-color: blueviolet;
+    /* height: 100px; */
+    /* width: 150px; */
+    /* display: flex; */
+    /* justify-content: center; */
+    /* align-items: center; */
+    /* text-align: center; */
+    /* margin: auto auto; */
+}
+#box6{
+    background-color: beige;
+    /* grid-column-start: 1; */
+    /* grid-column-end: 5; */
+    /* grid-row-start: 4; */
+     /* grid-row-end: 6; */
+     /* grid-row: 4/6; */
+     /* grid-column: span 4; */
+}
+#box7{
+    background-color: chocolate;
+}
+#box8{
+    background-color: aquamarine;
+}
+#box9{
+    background-color: chartreuse;
+}
+#box10{
+    background-color: brown;
+}

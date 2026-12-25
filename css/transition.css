@@ -1,0 +1,54 @@
+.box{
+    background-color: red;
+    height:200px;
+    width:200px;
+     /* transition-property: background-color,height,width; */
+    /* transition-duration: 5s; */
+    /* transition-timing-function: ease; */
+    /* transition-delay: 1ms; */
+    /* transition: background-color 5s ease 1ms; */
+     transition: transform 5s ease 1ms; 
+}
+ .box:hover{
+    /* background-color: blue; */
+    /* height: 300px; */
+    /* width: 300px; */
+    transform: translate(200px);
+    /* border-radius: 50%; */
+} 
+/* new css start for box two======= */
+
+ body{ 
+    text-align: center;
+    font-family:'Arial Narrow', Arial, sans-serif;
+    padding: 50px;
+} 
+
+.box2{
+    width: 150px;
+    height: 150px;
+    background-color: blanchedalmond;
+    margin: 50px auto;
+    /* transition: all 10s ease-in; */
+/* border-radius: 50%; */
+}
+.box2:hover{
+    background-color: aliceblue;
+    background-image: linear-gradient(to right,red,orange,yellow,green,blue,indigo,violet);
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    transform:rotate(360deg);
+    border-top: 3px solid black;
+    border-left: 4px rgb(13, 13, 217);
+}
+.img-box,.myimage{
+    height: 50px;
+    width: 50px;
+    border: radius 50px;
+    margin: auto auto;
+    transition: all 500ms ease;
+}
+.img-box,.myimage:hover{
+    transform:scale(2);
+}

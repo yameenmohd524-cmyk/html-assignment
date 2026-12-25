@@ -1,0 +1,60 @@
+.div-1{
+    height: 100px;
+    width: 100px;
+    background-color: crimson;
+    position: relative;
+    left: 200px;
+    top: 200px;
+    /* transform: rotateX(45deg); */
+    transform: rotate(360deg);
+    /* transform: translateX(250px); */
+    /* transform: translateY(250); */
+    transform: translate(150px,120px);
+    transform: skew(120deg);
+}
+.div-2{
+    background-color: aquamarine;
+    height: 100px;
+    width: 100px;
+    position:relative;
+    left: 500px;
+    top: 100px;
+    /* transform: rotate(160deg); */
+    transform: skewX(30deg);
+
+}
+
+.div-3{
+    background-color: rgb(125,4,567);
+    height: 100px;
+    width: 100px;
+    position: relative;
+    left: 20px;
+    top: 100px;
+    transform:rotate(70deg);
+    transform: skewY(30deg);
+}
+.div-4{
+    background-color: bisque;
+    height: 100px;
+    width: 100px;
+    position: relative;
+    left: 370px;
+    top: 100px;
+    transform: rotate(30deg);
+    transform: skew(20deg,30deg);
+}
+
+.div-5{
+    background-color: chartreuse;
+    height: 100px;
+    width: 100px;
+    position: relative;
+    left:120px;
+    top:100px;
+    transform: rotate(-36deg);
+    /* transform:scaleX(.5); */
+    /* transform:scaleY(.5); */
+    transform: scale(2,1.5);
+
+}
